@@ -60,6 +60,10 @@ plugins/teach/skills/make-lecture-deck/
 
 The Claude plugin packages the same single skill. No separate workshop-document skill is included.
 
+## Test the teaching skill
+
+[Forward test and scoring rubric](tests/forward-test.md) — create a fresh 8-slide lecture and assess its actual visual teaching behavior, evidence, readability and activity. This is different from structural validation.
+
 ## Validate
 
 ```bash
