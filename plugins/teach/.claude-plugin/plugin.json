@@ -1,10 +1,18 @@
 {
   "name": "teach",
-  "version": "0.2.0",
-  "description": "Teaching skills: build and revise lecture decks (and later workshop docs) the way Chaklam wants them, and work through his comments.",
-  "author": { "name": "Chaklam Silpasuwanchai" },
+  "version": "0.3.0",
+  "description": "Create and revise engaging lecture decks using varied visuals, plain English, credible evidence, and practical exercises.",
+  "author": {
+    "name": "Chaklam Silpasuwanchai"
+  },
   "homepage": "https://github.com/chaklam-silpasuwanchai/make-lectures",
   "repository": "https://github.com/chaklam-silpasuwanchai/make-lectures",
   "license": "MIT",
-  "keywords": ["teaching", "lecture", "slides", "workshop", "presentation"]
+  "keywords": [
+    "teaching",
+    "lecture",
+    "slides",
+    "workshop",
+    "presentation"
+  ]
 }

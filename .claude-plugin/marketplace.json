@@ -1,14 +1,20 @@
 {
   "name": "make-lectures",
-  "owner": { "name": "Chaklam Silpasuwanchai" },
-  "metadata": { "description": "Skills for making teaching materials: lecture decks and workshop docs." },
+  "owner": {
+    "name": "Chaklam Silpasuwanchai"
+  },
+  "metadata": {
+    "description": "One portable skill for visual, evidence-based lecture decks."
+  },
   "plugins": [
     {
       "name": "teach",
       "source": "./plugins/teach",
-      "description": "Build and revise lecture decks for professionals (plain English, maps, big visuals, sourced claims, real cases, a workshop) and write workshop handouts; handle his comments on both.",
-      "version": "0.2.0",
-      "author": { "name": "Chaklam Silpasuwanchai" },
+      "description": "Create and revise engaging lecture decks using varied visuals, plain English, credible evidence, and practical exercises.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Chaklam Silpasuwanchai"
+      },
       "license": "MIT",
       "category": "productivity"
     }

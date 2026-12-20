@@ -1,40 +1,69 @@
-# make-lectures (v0.2.0)
+# make-lectures (v0.3.0)
 
-Skills for making teaching materials the way Chaklam wants them: plain English, low reading load, big visuals, a source on every claim, real cases, and a hands-on activity. Lecture decks and workshop docs.
+One reusable skill, `make-lecture-deck`, for creating and revising teaching presentations in Chaklam Silpasuwanchai's style. It is designed for university students, professionals and executives: plain English, varied visuals, research evidence, clear examples and practical activities. The lesson determines the layout, not the other way around.
 
 ## Install
 
-In Claude Code:
+### Codex
+
+From a terminal (macOS/Linux), clone this repository and copy the **whole** skill folder into your user-level skills directory:
+
+```bash
+git clone https://github.com/chaklam-silpasuwanchai/make-lectures.git
+mkdir -p ~/.agents/skills
+cp -R make-lectures/plugins/teach/skills/make-lecture-deck ~/.agents/skills/
+```
+
+For a project-specific installation, use `.agents/skills/` within the project instead. If updating, replace the previous skill folder (including its references), not just SKILL.md. Start a new Codex session, then invoke `$make-lecture-deck` or describe a relevant task. See [OpenAI skill installation guidance](https://developers.openai.com/api/reference/cli).
+
+### Claude Code
+
+In Claude Code, add the marketplace and install the plugin:
 
 ```
 /plugin marketplace add chaklam-silpasuwanchai/make-lectures
 /plugin install teach@make-lectures
 ```
 
-In the Claude app, you can also save a skill directly from a chat or upload its folder.
+Alternatively copy the complete skill folder to `~/.claude/skills/` (user scope) or `.claude/skills/` (project scope). Invoke the installed skill, e.g. `/make-lecture-deck` for a manually installed skill, or ask Claude to make a lecture deck. Update or remove the old plugin/skill to avoid duplicate instructions.
 
-## Skills
+### Claude web/desktop
 
-| Skill | What it does | Say |
-|---|---|---|
-| `make-lecture-deck` | Builds and revises a lecture or workshop slide deck, and works through your slide comments one by one. | "make a lecture on …", "redesign my slides", "handle my comments on the deck" |
-| `make-workshop-doc` | Writes and revises a hands-on workshop handout (labs, prompts, screenshots, diagrams, charts), and works through your doc comments. | "rewrite my workshop handout", "make a workshop doc", "handle my comments on the workshop doc" |
+Clone/download the repository, ZIP just the `make-lecture-deck/` folder (including its SKILL.md and references), then use Plugins → Add → Upload plugin, or Customize → Skills → Upload a skill if your UI uses the older name. Enable the skill. [Claude custom skills documentation](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
 
-## How it learns
+## Use
 
-Each rule in each skill's `references/rules.md` comes from a real comment, quoted next to it. When a new comment states a general preference, the skill offers to add it there, so you only have to say it once.
+- "Use make-lecture-deck to build a two-hour lecture on AI agents for business executives, with a hands-on activity."
+- "Read my existing Google Slides and improve the flow, simplify the wording, and make the diagrams more visual."
+- "Revise only this slide. Keep the seven circles, add one meaningful example below each, and use plain English."
+- "Find one convincing study with a graph, cite each result, and add a short provocative interlude."
 
-## Layout
+The assistant needs appropriate presentation-editing tools to build or edit slide files, and access to web search for current facts and image sources. Installation does not grant these permissions or install connectors.
+
+## What this skill teaches
+
+- Visual variety: circles and maps, graphs, tables, flow diagrams, realistic pictures and screenshots, source-backed quotes, and memorable memes.
+- Tease a concept before giving the answer; use a concrete worked example to explain it, and evidence to prove the point.
+- Preserve requested structure and visual motifs; keep slide text large, spare and readable.
+- Cite numerical claims and images precisely; separate confirmed facts from illustrative examples.
+- Edit the live deck carefully, render/inspect changes, and finish with something learners can use.
+
+## Repository layout
 
 ```
 plugins/teach/skills/make-lecture-deck/
-  SKILL.md                  the steps
-  references/rules.md       slide rules, each with the comment that taught it
-  references/cases.md       how to pick interesting case studies
-  references/comments.md    how to work through slide comments
-  references/genai-content.md  content decisions from the GenAI lecture
-plugins/teach/skills/make-workshop-doc/
-  SKILL.md                  the steps
-  references/format.md      section order and the lab format
-  references/rules.md       doc rules, each with the comment that taught it
+  SKILL.md
+  references/
+    visual-language.md
+    evidence-and-examples.md
 ```
+
+The Claude plugin packages the same single skill. No separate workshop-document skill is included.
+
+## Validate
+
+```bash
+python3 scripts/validate.py
+```
+
+This checks the single skill, frontmatter, linked references, and matching release metadata. The skill itself has no Python or JavaScript dependencies.
