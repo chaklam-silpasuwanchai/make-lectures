@@ -11,7 +11,7 @@
       "name": "teach",
       "source": "./plugins/teach",
       "description": "Create and revise engaging lecture decks using varied visuals, plain English, credible evidence, and practical exercises.",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "author": {
         "name": "Chaklam Silpasuwanchai"
       },
