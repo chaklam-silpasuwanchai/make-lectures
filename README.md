@@ -1,4 +1,4 @@
-# make-lectures (v0.3.0)
+# make-lectures (v0.4.0)
 
 One reusable skill, `make-lecture-deck`, for creating and revising teaching presentations in Chaklam Silpasuwanchai's style. It is designed for university students, professionals and executives: plain English, varied visuals, research evidence, clear examples and practical activities. The lesson determines the layout, not the other way around.
 
@@ -42,10 +42,10 @@ The assistant needs appropriate presentation-editing tools to build or edit slid
 
 ## What this skill teaches
 
-- Visual variety: circles and maps, graphs, tables, flow diagrams, realistic pictures and screenshots, source-backed quotes, and memorable memes.
+- Visual variety: plan distinct compositions and meaningful images, circles, graphs, tables, diagrams, source-backed quotes and memorable memes; avoid repetitive text boxes and card grids.
 - Tease a concept before giving the answer; use a concrete worked example to explain it, and evidence to prove the point.
 - Preserve requested structure and visual motifs; keep slide text large, spare and readable.
-- Cite numerical claims and images precisely; separate confirmed facts from illustrative examples.
+- Cite numerical claims and images precisely; prefer labeled comparisons over unexplained ranges, and separate confirmed facts from illustrative examples.
 - Edit the live deck carefully, render/inspect changes, and finish with something learners can use.
 
 ## Repository layout
