@@ -33,6 +33,14 @@ Clone/download the repository, ZIP just the `make-lecture-deck/` folder (includi
 
 ## Use
 
+The skill chooses its mode automatically:
+
+- **Existing deck:** review and suggest slide-specific improvements first. No live changes until you approve or request an edit.
+- **No existing deck:** create a new lecture from scratch, including research, narrative, visuals and activities where appropriate.
+- **Explicit edit or approval:** update the existing deck in place.
+
+The skill also applies an intellectual-value gate: a slide should teach something meaningful, not just state the obvious. Credible research can justify a familiar point when it gives a useful magnitude, mechanism or practical consequence.
+
 - "Use make-lecture-deck to build a two-hour lecture on AI agents for business executives, with a hands-on activity."
 - "Read my existing Google Slides and improve the flow, simplify the wording, and make the diagrams more visual."
 - "Revise only this slide. Keep the seven circles, add one meaningful example below each, and use plain English."
